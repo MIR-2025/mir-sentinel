@@ -1,6 +1,6 @@
 {
   "name": "mir-sentinel",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MIR Sentinel log toolkit: a tolerant, zero-dependency parser for heterogeneous web/access log lines (source / method / path / status / ip + attack / bot / asset / proxy flags), plus a directory log-shipper for power users.",
   "type": "module",
   "main": "index.js",
