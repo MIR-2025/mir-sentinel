@@ -2,6 +2,14 @@
   "name": "mir-sentinel",
   "version": "0.1.1",
   "description": "MIR Sentinel log toolkit: a tolerant, zero-dependency parser for heterogeneous web/access log lines (source / method / path / status / ip + attack / bot / asset / proxy flags), plus a directory log-shipper for power users.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MIR-2025/mir-sentinel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MIR-2025/mir-sentinel/issues"
+  },
+  "homepage": "https://github.com/MIR-2025/mir-sentinel#readme",
   "type": "module",
   "main": "index.js",
   "exports": {
