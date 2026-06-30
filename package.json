@@ -1,0 +1,39 @@
+{
+  "name": "mir-sentinel",
+  "version": "0.1.0",
+  "description": "MIR Sentinel log toolkit: a tolerant, zero-dependency parser for heterogeneous web/access log lines (source / method / path / status / ip + attack / bot / asset / proxy flags), plus a directory log-shipper for power users.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "bin": {
+    "mir-sentinel-shipper": "bin/mir-sentinel-shipper.sh"
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "bin/"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "log",
+    "parser",
+    "access-log",
+    "apache",
+    "nginx",
+    "combined-log",
+    "log-parsing",
+    "log-shipper",
+    "security",
+    "web-logs",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "author": "Richard Whitney",
+  "engines": {
+    "node": ">=18"
+  }
+}
